@@ -1,0 +1,17 @@
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\bin\Debug\net10.0-windows\GroupPosActivity.exe
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\bin\Debug\net10.0-windows\GroupPosActivity.deps.json
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\bin\Debug\net10.0-windows\GroupPosActivity.runtimeconfig.json
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\bin\Debug\net10.0-windows\GroupPosActivity.dll
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\bin\Debug\net10.0-windows\GroupPosActivity.pdb
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.Form1.resources
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.csproj.GenerateResource.cache
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.AssemblyInfoInputs.cache
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.AssemblyInfo.cs
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.csproj.CoreCompileInputs.cache
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.dll
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\refint\GroupPosActivity.dll
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.pdb
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.genruntimeconfig.cache
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\ref\GroupPosActivity.dll
+C:\Users\Asuf_Tuf Gaming\source\repos\GroupPosActivity\GroupPosActivity\obj\Debug\net10.0-windows\GroupPosActivity.Properties.Resources.resources
